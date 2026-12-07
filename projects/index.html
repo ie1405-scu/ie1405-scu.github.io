@@ -78,6 +78,40 @@
 .project-page a:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
 @media(max-width:640px){.project-page{padding-top:16px}.project-page .grid,.project-page .phases{grid-template-columns:minmax(0,1fr)}.project-page .funding{grid-template-columns:repeat(2,minmax(0,1fr))}.project-page .actions,.project-page .closing{align-items:stretch}.project-page .action{white-space:normal}.project-page .closing .action{width:100%}}
 @media print{.project-page .launch::before{display:none}.project-page .pcard,.project-page .phase{break-inside:avoid}.project-page .actions{display:none}}
+
+/* Pitch-deck storyboard: consistent cards, a distinct market lesson and reference library. */
+.project-page .deck-group>.grid{gap:14px;align-items:stretch}
+.project-page .deck-card{position:relative;display:grid;grid-template-columns:42px minmax(0,1fr);align-content:start;column-gap:13px;row-gap:5px;border:1px solid var(--rule);padding:19px;border-radius:16px;box-shadow:0 3px 0 var(--rule-soft)}
+.project-page .deck-card.required{border-inline-start:1px solid var(--rule);border-top:3px solid var(--accent)}
+.project-page .deck-card .number{display:grid;place-items:center;grid-column:1;grid-row:1 / span 2;width:40px;height:40px;margin:0;border-radius:11px;background:var(--code);color:var(--accent);font:700 15px/1 var(--mono)}
+.project-page .deck-card h4{grid-column:2;margin:0;line-height:1.55;font-size:18px}
+.project-page .deck-card h4 bdi{display:block;color:var(--muted);font:13px/1.5 var(--mono);margin-top:5px;text-align:right}
+.project-page .deck-card p{grid-column:1/-1;margin:8px 0 0;font-size:15px;line-height:1.95}
+.project-page .deck-card.optional{border:1px dashed var(--dash);box-shadow:none}
+.project-page .deck-card.optional .number{color:var(--muted)}
+.project-page .deck-heading{padding-bottom:9px;border-bottom:1px solid var(--rule)}
+.project-page .deck-group.optional-group>.grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+.project-page .market-lesson{margin:18px 0;padding:20px;border:1px solid var(--rule);border-radius:16px;background:var(--surface)}
+.project-page .market-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:20px;align-items:center;margin-top:12px}
+.project-page .market-figure{display:block;width:100%;height:auto;max-width:280px;margin:auto;fill:none;stroke:none}
+.project-page .market-figure text{font:700 14px var(--mono);fill:var(--ink);stroke:none}
+.project-page .market-terms{margin:0}
+.project-page .market-terms dt{color:var(--accent);font-weight:750;margin:0 0 3px}
+.project-page .market-terms dt bdi{font:12px/1.6 var(--mono);color:var(--muted);display:block;text-align:right}
+.project-page .market-terms dd{margin:0 0 12px;color:var(--ink);font-size:15px}
+.project-page .market-terms dd:last-child{margin-bottom:0}
+.project-page .market-example{margin-top:14px;padding:12px 14px;border-radius:10px;background:var(--code);font-size:15px}
+.project-page .sample-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:16px 0}
+.project-page .sample{display:flex;flex-direction:column;align-items:stretch;gap:8px;padding:16px;background:var(--surface);border:1px solid var(--rule);border-radius:14px}
+.project-page .sample-top{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.project-page .sample-name{font:700 18px/1.6 var(--mono);color:var(--ink)}
+.project-page .sample-stage{font:12px/1.6 var(--mono);color:var(--muted);background:var(--code);padding:4px 8px;border-radius:6px}
+.project-page .sample p{font-size:15px;color:var(--muted);margin:0}
+.project-page .sample a{margin-top:auto;display:inline-flex;align-items:center;gap:6px;min-height:44px;font-weight:700;font-size:14px;text-decoration:none}
+.project-page .sample a:hover{text-decoration:underline}
+.project-page .sample a svg{width:15px;height:15px}
+@media(min-width:641px) and (max-width:790px){.project-page .deck-group.optional-group>.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){.project-page .deck-group.optional-group>.grid,.project-page .sample-grid,.project-page .market-layout{grid-template-columns:minmax(0,1fr)}.project-page .deck-card{padding:16px}.project-page .market-figure{max-width:230px}}
 </style>
 <div class="project-page">
 <header class="launch">
@@ -86,7 +120,7 @@
   <h1>قبل از اینکه کد بزنید، <span>از ایده‌تان دفاع کنید.</span></h1>
   <p class="intro">یک مشکل واقعی پیدا کنید، سه نفر دور یک ایده جمع شوید و نشان دهید چرا راه‌حل شما ارزش ساخته‌شدن دارد. قرار است مثل یک تیم استارتاپی فکر کنید و مثل یک مهندس، برای ادعاهایتان دلیل داشته باشید.</p>
   <p><span class="deadline">مهلت مرحلهٔ اول: ۱۸ آذر ۱۴۰۵</span></p>
-  <div class="actions"><a class="action" href="#pitch-guide">راهنمای ساخت Pitch Deck</a><a class="action secondary" href="#register">ثبت ایده و گروه</a></div>
+  <div class="actions"><a class="action" href="#pitch-guide">راهنمای ساخت Pitch Deck</a><a class="action secondary" href="#pitch-examples">نمونه‌های واقعی</a><a class="action secondary" href="#register">ثبت ایده و گروه</a></div>
 </header>
 <section class="block" aria-labelledby="phase-title">
   <h2 id="phase-title">دو مرحله؛ دو سؤال متفاوت</h2>
@@ -117,20 +151,50 @@
     <div class="deck-heading"><h3>بخش‌های ضروری</h3><span>حتماً در ارائه پوشش داده شوند</span></div>
     <div class="grid"><article class="pcard deck-card required"><span class="number" aria-hidden="true">01</span><h4>مسئله <bdi dir="ltr">(Problem)</bdi></h4><p>با یک موقعیت واقعی شروع کنید؛ چه کسی با چه مشکلی روبه‌رو می‌شود و چرا حل آن مهم است؟ یک مثال، مشاهده یا گفت‌وگوی واقعی بیاورید و فرض‌ها را به‌جای شواهد قطعی معرفی نکنید.</p></article>
 <article class="pcard deck-card required"><span class="number" aria-hidden="true">02</span><h4>کاربران هدف <bdi dir="ltr">(Target Users)</bdi></h4><p>اولین کاربران شما چه کسانی‌اند (Early Adopters)؟ به‌جای «همه»، یک گروه مشخص را انتخاب کنید؛ اگر کاربر و مشتری متفاوت‌اند، تفاوتشان را توضیح دهید.</p></article>
-<article class="pcard deck-card required"><span class="number" aria-hidden="true">03</span><h4>راه‌حل <bdi dir="ltr">(Solution)</bdi></h4><p>در چند جمله بگویید محصول اینترنتی شما چگونه مسئله را حل می‌کند. مسیر اصلی کاربر را از ورود تا رسیدن به نتیجه روایت کنید (User Journey).</p></article>
-<article class="pcard deck-card required"><span class="number" aria-hidden="true">04</span><h4>ارزش پیشنهادی <bdi dir="ltr">(Value Proposition)</bdi></h4><p>چرا کاربر باید از راه‌حل شما استفاده کند؟ گزینه‌های موجود (Alternatives) را بشناسید و توضیح دهید محصولتان چه چیز را ساده‌تر، سریع‌تر یا بهتر می‌کند.</p></article>
-<article class="pcard deck-card required"><span class="number" aria-hidden="true">05</span><h4>تصویر محصول و نسخهٔ اولیه <bdi dir="ltr">(Product / MVP)</bdi></h4><p>حداقل قابلیت‌های لازم برای آزمودن ایده (Minimum Viable Product) را مشخص کنید. چند تصویر از صفحات کلیدی و مسیر استفاده ارائه دهید؛ طرح دستی (Sketch)، وایرفریم (Wireframe) یا نمونهٔ تعاملی (Prototype) کافی است و محصول نهایی لازم نیست.</p></article>
-<article class="pcard deck-card required"><span class="number" aria-hidden="true">06</span><h4>امکان‌پذیری و ریسک‌ها <bdi dir="ltr">(Feasibility & Risks)</bdi></h4><p>با زمان، مهارت و امکانات درس چه چیزی واقعاً قابل ساخت است؟ مهم‌ترین فرض یا ریسک فنی را مشخص کنید و بگویید چگونه آن را بررسی می‌کنید. هنوز نیازی به انتخاب قطعی پشتهٔ فناوری نیست.</p></article>
-<article class="pcard deck-card required"><span class="number" aria-hidden="true">07</span><h4>تیم <bdi dir="ltr">(Team)</bdi></h4><p>سه عضو را معرفی کنید: چه مهارتی به تیم می‌آورند، نقش اولیهٔ هر نفر چیست و چرا این تیم می‌تواند ایده را به محصول تبدیل کند؟ نقش‌ها در طول پروژه می‌توانند دقیق‌تر شوند.</p></article></div>
+<article class="pcard deck-card required"><span class="number" aria-hidden="true">03</span><h4>اندازهٔ بازار <bdi dir="ltr">(Market Size)</bdi></h4><p>این مشکل چند نفر را درگیر می‌کند؟ از کل بازار (TAM) به بازار قابل خدمت (SAM) و سهم واقع‌بینانهٔ اولیه (SOM) برسید. یک تخمین ساده با منبع و فرض‌های روشن کافی است. <a href="#market-size">راهنمای محاسبه و مثال</a></p></article>
+<article class="pcard deck-card required"><span class="number" aria-hidden="true">04</span><h4>راه‌حل <bdi dir="ltr">(Solution)</bdi></h4><p>در چند جمله بگویید محصول اینترنتی شما چگونه مسئله را حل می‌کند. مسیر اصلی کاربر را از ورود تا رسیدن به نتیجه روایت کنید (User Journey).</p></article>
+<article class="pcard deck-card required"><span class="number" aria-hidden="true">05</span><h4>ارزش پیشنهادی <bdi dir="ltr">(Value Proposition)</bdi></h4><p>چرا کاربر باید از راه‌حل شما استفاده کند؟ گزینه‌های موجود (Alternatives) را بشناسید و توضیح دهید محصولتان چه چیز را ساده‌تر، سریع‌تر یا بهتر می‌کند.</p></article>
+<article class="pcard deck-card required"><span class="number" aria-hidden="true">06</span><h4>تصویر محصول و نسخهٔ اولیه <bdi dir="ltr">(Product / MVP)</bdi></h4><p>حداقل قابلیت‌های لازم برای آزمودن ایده (Minimum Viable Product) را مشخص کنید. چند تصویر از صفحات کلیدی و مسیر استفاده ارائه دهید؛ طرح دستی (Sketch)، وایرفریم (Wireframe) یا نمونهٔ تعاملی (Prototype) کافی است و محصول نهایی لازم نیست.</p></article>
+<article class="pcard deck-card required"><span class="number" aria-hidden="true">07</span><h4>امکان‌پذیری و ریسک‌ها <bdi dir="ltr">(Feasibility & Risks)</bdi></h4><p>با زمان، مهارت و امکانات درس چه چیزی واقعاً قابل ساخت است؟ مهم‌ترین فرض یا ریسک فنی را مشخص کنید و بگویید چگونه آن را بررسی می‌کنید. هنوز نیازی به انتخاب قطعی پشتهٔ فناوری نیست.</p></article>
+<article class="pcard deck-card required"><span class="number" aria-hidden="true">08</span><h4>تیم <bdi dir="ltr">(Team)</bdi></h4><p>سه عضو را معرفی کنید: چه مهارتی به تیم می‌آورند، نقش اولیهٔ هر نفر چیست و چرا این تیم می‌تواند ایده را به محصول تبدیل کند؟ نقش‌ها در طول پروژه می‌توانند دقیق‌تر شوند.</p></article></div>
   </div>
-  <div class="deck-group">
+  <div class="deck-group optional-group">
     <div class="deck-heading"><h3>بخش‌های تکمیلی</h3><span>در صورت ارتباط با ایده و داشتن اطلاعات</span></div>
     <div class="grid"><article class="pcard deck-card optional"><span class="number" aria-hidden="true">+01</span><h4>اعتبارسنجی اولیه <bdi dir="ltr">(Validation)</bdi></h4><p>اگر با کاربران احتمالی صحبت کرده‌اید یا بازخوردی گرفته‌اید، نتیجه را نشان دهید. شواهد واقعی ارزشمندند؛ عدد یا کاربر ساختگی نه.</p></article>
 <article class="pcard deck-card optional"><span class="number" aria-hidden="true">+02</span><h4>مدل کسب‌وکار <bdi dir="ltr">(Business Model)</bdi></h4><p>اگر برای ایده‌تان موضوعیت دارد، بگویید چه کسی ممکن است هزینه بپردازد و چرا. پیش‌بینی درآمد، ارزش‌گذاری یا درخواست واقعی سرمایه لازم نیست.</p></article>
 <article class="pcard deck-card optional"><span class="number" aria-hidden="true">+03</span><h4>نقشهٔ راه اولیه <bdi dir="ltr">(Roadmap)</bdi></h4><p>چند گام کوتاه برای رسیدن به MVP پیشنهاد دهید و بگویید اول چه چیزی را می‌سازید. زمان‌بندی دقیق و برنامهٔ فنی نهایی به مرحلهٔ بعد موکول می‌شود.</p></article></div>
   </div>
+<aside class="market-lesson" id="market-size" aria-labelledby="market-title">
+  <h3 id="market-title">از یک مسئله تا اندازهٔ فرصت (Market Size)</h3>
+  <p>وقتی مشکل و کاربران هدف را شناختید، بپرسید چند نفر دیگر همین نیاز را دارند و واقعاً به چند نفر از آن‌ها می‌توانید برسید. سه لایهٔ زیر به شما کمک می‌کند از یک بازار بزرگ به نقطهٔ شروع واقع‌بینانه برسید.</p>
+  <div class="market-layout">
+    <svg class="market-figure" viewBox="0 0 250 250" role="img" aria-labelledby="market-figure-title"><title id="market-figure-title">سه دایرهٔ تودرتو؛ SOM زیرمجموعهٔ SAM و SAM زیرمجموعهٔ TAM است. اندازه‌ها نمادین‌اند.</title>
+      <circle cx="125" cy="125" r="116" fill="var(--code)" stroke="var(--accent)" stroke-width="1.5"/>
+      <circle cx="125" cy="156" r="83" fill="var(--ex-soft)" stroke="var(--ex)" stroke-width="1.5"/>
+      <circle cx="125" cy="194" r="43" fill="var(--warm-soft)" stroke="var(--warm)" stroke-width="1.5"/>
+      <text x="125" y="50" text-anchor="middle" direction="ltr">TAM</text>
+      <text x="125" y="119" text-anchor="middle" direction="ltr">SAM</text>
+      <text x="125" y="199" text-anchor="middle" direction="ltr">SOM</text>
+    </svg>
+    <dl class="market-terms">
+      <dt>کل بازار بالقوه (TAM)<bdi dir="ltr">Total Addressable Market</bdi></dt><dd>همهٔ مشتریان یا کاربران بالقوه‌ای که چنین نیازی دارند.</dd>
+      <dt>بازار قابل خدمت (SAM)<bdi dir="ltr">Serviceable Available Market</bdi></dt><dd>بخشی از TAM که با دامنهٔ محصول، جغرافیا و محدودیت‌های فعلی می‌توانید به آن خدمت کنید.</dd>
+      <dt>بازار قابل دستیابی (SOM)<bdi dir="ltr">Serviceable Obtainable Market</bdi></dt><dd>بخشی از SAM که با منابع و ظرفیت تیم، در یک بازهٔ زمانی مشخص واقع‌بینانه می‌توانید جذب کنید.</dd>
+    </dl>
+  </div>
+  <div class="market-example"><strong>مثال فرضی: سفارش اینترنتی بوفه</strong><p>اگر محصول برای بوفه‌های دانشگاهی طراحی شده باشد، TAM می‌تواند تعداد دانشجویان دارای این نیاز در ایران و SAM دانشجویان دارای این نیاز در دانشگاه شهید چمران باشد. برای SOM فرض کنید در دانشکدهٔ مهندسی ۱۰۰۰ دانشجوی واجد شرایط دارید و می‌توانید در سه ماه اول ۱۰٪ آن‌ها را جذب کنید: ۱۰۰ کاربر. این اعداد فقط برای آموزش‌اند، نه آمار واقعی دانشگاه.</p><p>در Pre-seed می‌توانید از تعداد کاربران یا مشتریان بالقوه شروع کنید؛ اگر مدل درآمدی روشنی دارید، اندازهٔ بازار را برحسب درآمد سالانه نیز تخمین بزنید. واحد، بازهٔ زمانی، منبع و فرض‌ها را مشخص کنید؛ ادعای سهم بازار بدون دلیل نکنید.</p></div>
+</aside>
   <aside class="example"><h3>مثال: از صف بوفه تا یک محصول اینترنتی</h3><p>«علی فقط ده دقیقه بین دو کلاس فرصت دارد، اما بیشتر آن را در صف بوفه می‌گذراند. اگر بتواند قبل از رسیدن سفارش بدهد و زمان تحویل را ببیند، وقتش هدر نمی‌رود.» حالا نشان دهید کاربران اولیه چه کسانی‌اند، چگونه سفارش می‌دهند، چه تفاوتی با روش فعلی دارد و کوچک‌ترین نسخه‌ای که می‌توانید بسازید چیست.</p></aside>
   <p class="note" style="margin-top:14px"><strong>معیار یک روایت خوب:</strong> بعد از دیدن ارائه، مخاطب باید بتواند در یک جمله بگوید چه کسی چه مشکلی دارد، محصول شما چگونه آن را حل می‌کند و چرا ساخت آن ارزش دارد.</p>
+</section>
+<section class="block" id="pitch-examples" aria-labelledby="examples-title">
+<h2 id="examples-title">از ارائه‌های واقعی الهام بگیرید</h2>
+<p>پیش از طراحی اسلایدهای خود، چند Pitch Deck مشهور را ورق بزنید. ببینید چگونه شرکت‌های موفق پیش از آنکه برند بزرگی شوند، داستان ایده، کاربران و فرصت خود را روایت کردند.</p>
+<div class="sample-grid"><article class="sample"><div class="sample-top"><bdi class="sample-name" dir="ltr">Airbnb</bdi><bdi class="sample-stage" dir="ltr">Early-stage · 2008–09</bdi></div><p>نمونه‌ای برای روایت مسئله، راه‌حل و برآورد اندازهٔ بازار؛ از همین نمونه شروع کنید.</p><a href="https://www.startups.com/articles/airbnb-pitch-deck-teardown-and-redesign" target="_blank" rel="noopener noreferrer">اسلایدهای اولیه و تحلیل <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></a></article>
+<article class="sample"><div class="sample-top"><bdi class="sample-name" dir="ltr">Uber (UberCab)</bdi><bdi class="sample-stage" dir="ltr">Pre-seed · 2008</bdi></div><p>ببینید چگونه یک ایدهٔ اولیهٔ حمل‌ونقل، پیش از ساخت محصول، به چشم‌اندازی روشن تبدیل شد.</p><a href="https://medium.com/@gc/the-beginning-of-uber-7fb17e544851" target="_blank" rel="noopener noreferrer">ارائهٔ اولیه از بنیان‌گذار <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></a></article>
+<article class="sample"><div class="sample-top"><bdi class="sample-name" dir="ltr">Buffer</bdi><bdi class="sample-stage" dir="ltr">Seed · 2011</bdi></div><p>نمونه‌ای برای ارائهٔ شواهد اولیه، رشد کاربران و مدل کسب‌وکار.</p><a href="https://buffer.com/resources/the-slide-deck-we-used-to-raise-half-a-million-dollars/" target="_blank" rel="noopener noreferrer">اسلایدها در وب‌سایت Buffer <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></a></article>
+<article class="sample"><div class="sample-top"><bdi class="sample-name" dir="ltr">LinkedIn</bdi><bdi class="sample-stage" dir="ltr">Series B · 2004</bdi></div><p>نمونهٔ مرحلهٔ رشد، با توضیح بنیان‌گذار دربارهٔ منطق اسلایدها؛ برای مقایسه، نه الگوی الزامی Pre-seed.</p><a href="https://www.reidhoffman.org/linkedin-pitch-to-greylock/" target="_blank" rel="noopener noreferrer">اسلایدها و توضیح بنیان‌گذار <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10"/></svg></a></article></div>
+<p class="note"><strong>نکته:</strong> ترتیب داستان و سادگی اسلایدها را یاد بگیرید، نه اینکه همهٔ اسلایدها را کپی کنید. این نمونه‌ها متعلق به مراحل متفاوت جذب سرمایه‌اند و همهٔ بخش‌های آن‌ها برای پروژهٔ شما الزامی نیست.</p>
 </section>
   <section class="block">
     <div class="head"><h2>شرایط ثبت</h2></div>

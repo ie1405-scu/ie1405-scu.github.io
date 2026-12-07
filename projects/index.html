@@ -18,53 +18,120 @@
 <nav class="marks" aria-label="پیوندهای سایت"><a href="../index.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"/></svg>جلسه‌ها</a><a href="../policy/">قواعد کلاس</a><a href="../projects/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>پروژه‌های دانشجویی</a><a href="https://ble.ir/ie_scu" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 11 18-5v12L3 14v-3zM11.6 16.8a3 3 0 1 1-5.8-1.6"/></svg>کانال درس در بله</a><a href="https://github.com/ie1405-scu/ie1405-scu.github.io"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m16 18 6-6-6-6M8 6l-6 6 6 6"/></svg>مخزن در GitHub</a></nav>
 </header>
 <main class="wrap" id="main"><style>
-  .project-page{--p:#0a6c86;color:var(--text,#202124)}
-  .project-page .hero{padding:1.5rem 0;border-bottom:1px solid var(--line,#ddd)}
-  .project-page .eyebrow{color:var(--p);font-weight:700}
-  .project-page h1{font-size:clamp(1.8rem,5vw,2.6rem);line-height:1.5}
-  .project-page p,.project-page li{line-height:2}
-  .project-page .muted{color:var(--muted,#666)}
-  .project-page .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:1rem;margin:1rem 0}
-  .project-page .pcard{border:1px solid var(--line,#ddd);border-radius:14px;padding:1rem}
-  .project-page .steps{padding-right:1.3rem}
-  .project-page .deadline{display:inline-block;border:1px solid var(--line,#ddd);border-radius:30px;padding:.4rem .8rem;font-weight:700}
-  .project-page .note{border-right:4px solid var(--p);padding:.7rem 1rem;background:var(--surface,#f5f7f8);border-radius:8px}
-  .project-page .cta{display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap}
-  .project-page .btn{background:var(--p);color:white!important;padding:.8rem 1rem;border-radius:10px;text-decoration:none;font-weight:700}
-  </style>
-  <div class="project-page">
-  <header class="hero">
-    <p class="eyebrow">پروژهٔ گروهی · مهندسی اینترنت · پاییز ۱۴۰۵</p>
-    <h1>از مسئله تا محصول؛ پروژه‌ات را معرفی کن</h1>
-    <p class="muted">یک مسئلهٔ واقعی را شناسایی کنید، برای آن راه‌حل و محصولی قابل دفاع طراحی کنید و در ادامه معماری و پیاده‌سازی آن را پیش ببرید. نقطهٔ شروع، یک Pitch Deck روشن و مستدل است.</p>
-    <span class="deadline">مهلت مرحلهٔ اول: ۱۸ آذر ۱۴۰۵</span>
-  </header>
-  <section class="block">
-    <div class="head"><h2>مسیر پروژه</h2><p>از ثبت ایده تا ارائهٔ محصول</p></div>
-    <ol class="steps">
-      <li><b>ثبت گروه و Pitch Deck</b> — معرفی سه عضو و تحویل PDF</li>
-      <li><b>بررسی و تأیید مدرس</b> — بررسی مسئله، راه‌حل و امکان‌پذیری</li>
-      <li><b>طراحی فنی</b> — معماری، اجزا، فناوری‌ها و برنامهٔ اجرا</li>
-      <li><b>پیاده‌سازی و ارائه</b> — ساخت، آزمایش و دفاع از تصمیم‌های مهندسی</li>
-    </ol>
-    <p class="note"><b>زمان‌بندی ارائه:</b> ارائه‌هایی که پس از ۱۸ آذر ۱۴۰۵ انجام شوند، با نمرهٔ منفی ثبت و ارزیابی خواهند شد.</p>
-  </section>
-  <section class="block">
-    <div class="head"><h2>راهنمای محتوای Pitch Deck</h2><p>این موضوع‌ها را با ترتیب منطقی در اسلایدها پوشش دهید.</p></div>
-    <div class="grid">
-      <article class="pcard"><h3>۱. مسئله (Problem)</h3><p>چه مشکلی وجود دارد؟ شواهد، مثال واقعی و پیامدهای حل‌نشدن آن چیست؟</p></article>
-      <article class="pcard"><h3>۲. کاربران هدف (Target Users)</h3><p>چه کسانی مسئله را تجربه می‌کنند؟ کاربر، مشتری و ذی‌نفع چه کسانی‌اند؟</p></article>
-      <article class="pcard"><h3>۳. راه‌حل (Solution)</h3><p>محصول شما چگونه مسئله را حل می‌کند؟ مسیر اصلی استفاده چیست؟</p></article>
-      <article class="pcard"><h3>۴. ارزش پیشنهادی (Value Proposition)</h3><p>چرا راه‌حل شما مفید است و چه چیزی را بهتر یا ممکن می‌کند؟</p></article>
-      <article class="pcard"><h3>۵. محصول (Product)</h3><p>قابلیت‌های اصلی و سناریوی کاربر را توضیح دهید و حتماً چند اسکرین‌شات از صفحات محصول یا پروتوتایپ آن قرار دهید؛ تصاویر باید بخش‌های مهم محصول و مسیر استفاده را نشان دهند.</p></article>
-      <article class="pcard"><h3>۶. فناوری (Technology)</h3><p>فناوری‌ها و ابزارهای احتمالی را همراه با دلیل انتخابشان توضیح دهید.</p></article>
-      <article class="pcard"><h3>۷. معماری (Architecture)</h3><p>اجزای اصلی، ارتباط آن‌ها و جریان داده را در یک نمودار ساده نشان دهید.</p></article>
-      <article class="pcard"><h3>۸. امکان‌پذیری (Feasibility)</h3><p>ریسک‌ها، دشواری‌های فنی، منابع لازم و فرض‌های نیازمند آزمایش چیست؟</p></article>
-      <article class="pcard"><h3>۹. نقشهٔ راه (Roadmap)</h3><p>مراحل توسعه، خروجی هر مرحله و اولویت قابلیت‌ها را زمان‌بندی کنید.</p></article>
-      <article class="pcard"><h3>۱۰. تیم (Team)</h3><p>سه عضو، مسئولیت هر نفر و مهارت‌هایی را که به پروژه می‌آورید معرفی کنید.</p></article>
-    </div>
-    <p class="note"><b>نکته:</b> Pitch Deck فقط فهرست قابلیت‌ها نیست؛ باید نشان دهد مسئله را فهمیده‌اید، انتخاب‌ها دلیل دارند و اجرای ایده در زمان و امکانات درس شدنی است.</p>
-  </section>
+/* Project-specific styling uses the shared theme tokens in site.css. */
+.project-page{color:var(--ink);padding-block:26px 8px;line-height:1.95}
+.project-page h1,.project-page h2,.project-page h3{color:var(--ink);line-height:1.6}
+.project-page h2{font-size:clamp(21px,4vw,27px);margin:0 0 12px;font-weight:800}
+.project-page h3{font-size:18px;margin:0 0 6px;font-weight:750}
+.project-page p{margin:0 0 12px}
+.project-page p:last-child{margin-bottom:0}
+.project-page .muted{color:var(--muted)}
+.project-page bdi[dir=ltr]{font-size:.92em;overflow-wrap:anywhere}
+.project-page .launch{position:relative;overflow:hidden;padding:clamp(20px,5vw,36px);border:1px solid var(--rule);border-radius:20px;background:var(--surface)}
+.project-page .launch::before{content:"";position:absolute;inset:0;pointer-events:none;background-image:linear-gradient(var(--rule-soft) 1px,transparent 1px),linear-gradient(90deg,var(--rule-soft) 1px,transparent 1px);background-size:28px 28px;opacity:.38;mask-image:linear-gradient(to left,transparent 18%,#000)}
+.project-page .launch>*{position:relative}
+.project-page .eyebrow{color:var(--accent);font-weight:750;font-size:14px;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.project-page .eyebrow::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 4px var(--code)}
+.project-page .launch h1{font-size:clamp(29px,6vw,46px);margin:14px 0;letter-spacing:-.025em;font-weight:850;max-width:22ch}
+.project-page .launch h1 span{color:var(--accent)}
+.project-page .launch .intro{font-size:clamp(16px,2.4vw,19px);max-width:65ch;color:var(--ink)}
+.project-page .actions{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:22px}
+.project-page .action{display:inline-flex;justify-content:center;align-items:center;min-height:44px;padding:8px 16px;border:1px solid var(--accent);border-radius:10px;background:var(--accent);color:var(--on-accent);font-weight:750;font-size:15px;text-decoration:none;text-align:center}
+.project-page .action:hover{background:var(--accent-strong);color:var(--on-accent)}
+.project-page .action.secondary{background:var(--surface);color:var(--accent)}
+.project-page .action.secondary:hover{background:var(--code);color:var(--accent-strong)}
+.project-page .deadline{display:inline-flex;gap:8px;align-items:center;font-size:14px;font-weight:750;color:var(--warm);background:var(--warm-soft);padding:5px 12px;border-radius:8px}
+.project-page .block{margin-top:32px;scroll-margin-top:16px}
+.project-page .mono{font:13px/1.6 var(--mono);letter-spacing:.025em;direction:ltr;unicode-bidi:isolate;display:inline-block;color:var(--muted)}
+.project-page .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:14px 0}
+.project-page .pcard{background:var(--surface);border:1px solid var(--rule);border-radius:14px;padding:18px;min-width:0}
+.project-page .pcard p{color:var(--muted);font-size:15.5px}
+.project-page .phases{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:14px 0}
+.project-page .phase{border:1px solid var(--rule);border-radius:14px;padding:20px;background:var(--surface)}
+.project-page .phase.active{border:2px solid var(--accent)}
+.project-page .phase.future{border-style:dashed}
+.project-page .phase .state-text{font-size:13px;font-weight:750;color:var(--muted);margin:4px 0 8px}
+.project-page .phase.active .state-text{color:var(--accent)}
+.project-page .funding{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));list-style:none;padding:0;gap:8px;margin:16px 0}
+.project-page .funding li{border:1px solid var(--rule);background:var(--surface);padding:12px;border-radius:10px;min-width:0}
+.project-page .funding li.current{border:2px solid var(--accent);background:var(--code)}
+.project-page .funding strong{display:block;color:var(--ink);font:700 13px/1.5 var(--mono);direction:ltr;text-align:right}
+.project-page .funding .current strong{color:var(--accent)}
+.project-page .funding small{display:block;color:var(--muted);font-size:13px;line-height:1.7;margin-top:6px}
+.project-page .note{border-inline-start:4px solid var(--accent);padding:12px 16px;background:var(--surface);border-radius:9px;color:var(--ink)}
+.project-page .note.warning{border-inline-start-color:var(--warm);background:var(--warm-soft)}
+.project-page .deck-group{margin:22px 0 0}
+.project-page .deck-heading{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.project-page .deck-heading h3{margin:0;font-size:19px}
+.project-page .deck-heading span{font-size:13px;font-weight:650;color:var(--muted)}
+.project-page .deck-card.required{border-inline-start:4px solid var(--accent)}
+.project-page .deck-card .number{font:13px/1.5 var(--mono);color:var(--accent);display:block;margin-bottom:8px}
+.project-page .deck-card.optional .number{color:var(--muted)}
+.project-page .deck-card h4{font-size:17px;margin:0 0 8px;line-height:1.7;color:var(--ink)}
+.project-page .deck-card h4 bdi{color:var(--muted);font-size:.85em;font-weight:600}
+.project-page .example{margin:14px 0 0;padding:16px 18px;border:1px dashed var(--dash);border-radius:12px;background:var(--surface)}
+.project-page .example p{font-size:15px;color:var(--ink)}
+.project-page .head{margin-bottom:10px}
+.project-page .head h2{margin:0}
+.project-page .closing{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;background:var(--surface);border:1px solid var(--accent);border-radius:16px;padding:22px}
+.project-page .closing h2{margin:0 0 4px}
+.project-page a:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
+@media(max-width:640px){.project-page{padding-top:16px}.project-page .grid,.project-page .phases{grid-template-columns:minmax(0,1fr)}.project-page .funding{grid-template-columns:repeat(2,minmax(0,1fr))}.project-page .actions,.project-page .closing{align-items:stretch}.project-page .action{white-space:normal}.project-page .closing .action{width:100%}}
+@media print{.project-page .launch::before{display:none}.project-page .pcard,.project-page .phase{break-inside:avoid}.project-page .actions{display:none}}
+</style>
+<div class="project-page">
+<header class="launch">
+  <p class="eyebrow">پروژهٔ گروهی · مهندسی اینترنت · پاییز ۱۴۰۵</p>
+  <span class="mono">PROJECT / 01 — PRE-SEED</span>
+  <h1>قبل از اینکه کد بزنید، <span>از ایده‌تان دفاع کنید.</span></h1>
+  <p class="intro">یک مشکل واقعی پیدا کنید، سه نفر دور یک ایده جمع شوید و نشان دهید چرا راه‌حل شما ارزش ساخته‌شدن دارد. قرار است مثل یک تیم استارتاپی فکر کنید و مثل یک مهندس، برای ادعاهایتان دلیل داشته باشید.</p>
+  <p><span class="deadline">مهلت مرحلهٔ اول: ۱۸ آذر ۱۴۰۵</span></p>
+  <div class="actions"><a class="action" href="#pitch-guide">راهنمای ساخت Pitch Deck</a><a class="action secondary" href="#register">ثبت ایده و گروه</a></div>
+</header>
+<section class="block" aria-labelledby="phase-title">
+  <h2 id="phase-title">دو مرحله؛ دو سؤال متفاوت</h2>
+  <div class="phases">
+    <article class="phase active"><span class="mono">01 / IDEA PITCH</span><p class="state-text">مرحلهٔ فعلی</p><h3>دفاع از ایده</h3><p>چرا این مسئله ارزش حل کردن دارد؟ گروه سه‌نفره و فایل معرفی ایده را ثبت کنید، از ایده دفاع کنید و بازخورد مدرس را بگیرید. خروجی این مرحله یک Pitch Deck قابل دفاع است.</p></article>
+    <article class="phase future"><span class="mono">02 / ENGINEERING DEFENSE</span><p class="state-text">مرحلهٔ بعد · جزئیات به‌زودی</p><h3>ارائهٔ پروژه و دفاع مهندسی</h3><p>محصول ساخته‌شده را ارائه می‌کنید (Demo) و از تصمیم‌های فنی، معماری (Architecture)، انتخاب فناوری‌ها و بده‌بستان‌های مهندسی (Trade-offs) دفاع می‌کنید. جزئیات و شرایط این مرحله بعداً اعلام خواهد شد.</p></article>
+  </div>
+  <p class="note warning"><strong>زمان‌بندی ارائه:</strong> ارائه‌های مرحلهٔ اول که پس از ۱۸ آذر ۱۴۰۵ انجام شوند، با نمرهٔ منفی ثبت و ارزیابی خواهند شد.</p>
+</section>
+<section class="block" aria-labelledby="pitch-title">
+  <h2 id="pitch-title">Pitch Deck چیست و چرا به آن نیاز داریم؟</h2>
+  <p>تصور کنید چند دقیقه فرصت دارید تا کسی را که هیچ شناختی از ایده‌تان ندارد، قانع کنید که یک مشکل واقعی را کشف کرده‌اید و تیم شما می‌تواند آن را حل کند. از زندگی یک کاربر شروع می‌کنید؛ مشکلی را که هر روز با آن دست‌وپنجه نرم می‌کند نشان می‌دهید، راه‌حلتان را معرفی می‌کنید و توضیح می‌دهید چرا ارزش دارد این ایده را امتحان کنید.</p>
+  <p>این داستان کوتاه و مستدل، در قالب مجموعه‌ای از اسلایدهای تصویری، ارائهٔ معرفی ایده (Pitch Deck) نام دارد. تیم‌های استارتاپی از آن برای معرفی محصول، جلب حمایت و جذب سرمایه (Fundraising) استفاده می‌کنند. هدف فقط نمایش امکانات یا زیبایی اسلاید نیست؛ باید مخاطب بتواند مسئله، راه‌حل، ارزش و توان تیم را درک کند.</p>
+  <h3>شما در کدام نقطه از مسیر هستید؟</h3>
+  <ol class="funding" aria-label="نمونه‌ای از مراحل متداول جذب سرمایه">
+    <li class="current" aria-current="step"><strong>01 / Pre-seed</strong><small>پیش‌بذری؛ شکل‌گیری ایده و تیم، کشف مسئله و آزمون اولیه. <b>شما اینجایید.</b></small></li>
+    <li><strong>02 / Seed</strong><small>بذری؛ توسعهٔ محصول اولیه، آزمودن بازار و یادگیری از کاربران.</small></li>
+    <li><strong>03 / Series A</strong><small>رشد پس از شواهد اولیهٔ تناسب محصول و بازار (Product-Market Fit).</small></li>
+    <li><strong>04 / Series B+</strong><small>گسترش تیم، بازار و مقیاس کسب‌وکار (Scale-up).</small></li>
+  </ol>
+  <p class="muted">این مسیر در دنیای واقعی برای همهٔ استارتاپ‌ها یکسان نیست. در درس، جذب سرمایه را شبیه‌سازی مفهومی می‌کنیم؛ هدف دریافت سرمایهٔ واقعی نیست.</p>
+  <p class="note"><strong>در مرحلهٔ Pre-seed از شما محصول آماده، درآمد، معماری نهایی یا طراحی کامل پایگاه داده نمی‌خواهیم.</strong> فعلاً باید نشان دهید مسئله‌ای ارزشمند، راه‌حلی معقول و تیمی برای ساختن آن دارید.</p>
+</section>
+<section class="block" id="pitch-guide" aria-labelledby="guide-title">
+  <h2 id="guide-title">داستان Pitch Deck شما چگونه پیش برود؟</h2>
+  <p>اسلایدها را مثل فصل‌های یک داستان بچینید: از مشکل یک انسان شروع کنید، آیندهٔ بهتر را نشان دهید، سپس توضیح دهید چه چیزی می‌سازید و چرا تیم شما قادر به ساخت آن است. تعداد اسلایدها را متناسب با روایت انتخاب کنید؛ لازم نیست هر موضوع دقیقاً یک اسلاید باشد.</p>
+  <div class="deck-group">
+    <div class="deck-heading"><h3>بخش‌های ضروری</h3><span>حتماً در ارائه پوشش داده شوند</span></div>
+    <div class="grid"><article class="pcard deck-card required"><span class="number" aria-hidden="true">01</span><h4>مسئله <bdi dir="ltr">(Problem)</bdi></h4><p>با یک موقعیت واقعی شروع کنید؛ چه کسی با چه مشکلی روبه‌رو می‌شود و چرا حل آن مهم است؟ یک مثال، مشاهده یا گفت‌وگوی واقعی بیاورید و فرض‌ها را به‌جای شواهد قطعی معرفی نکنید.</p></article>
+<article class="pcard deck-card required"><span class="number" aria-hidden="true">02</span><h4>کاربران هدف <bdi dir="ltr">(Target Users)</bdi></h4><p>اولین کاربران شما چه کسانی‌اند (Early Adopters)؟ به‌جای «همه»، یک گروه مشخص را انتخاب کنید؛ اگر کاربر و مشتری متفاوت‌اند، تفاوتشان را توضیح دهید.</p></article>
+<article class="pcard deck-card required"><span class="number" aria-hidden="true">03</span><h4>راه‌حل <bdi dir="ltr">(Solution)</bdi></h4><p>در چند جمله بگویید محصول اینترنتی شما چگونه مسئله را حل می‌کند. مسیر اصلی کاربر را از ورود تا رسیدن به نتیجه روایت کنید (User Journey).</p></article>
+<article class="pcard deck-card required"><span class="number" aria-hidden="true">04</span><h4>ارزش پیشنهادی <bdi dir="ltr">(Value Proposition)</bdi></h4><p>چرا کاربر باید از راه‌حل شما استفاده کند؟ گزینه‌های موجود (Alternatives) را بشناسید و توضیح دهید محصولتان چه چیز را ساده‌تر، سریع‌تر یا بهتر می‌کند.</p></article>
+<article class="pcard deck-card required"><span class="number" aria-hidden="true">05</span><h4>تصویر محصول و نسخهٔ اولیه <bdi dir="ltr">(Product / MVP)</bdi></h4><p>حداقل قابلیت‌های لازم برای آزمودن ایده (Minimum Viable Product) را مشخص کنید. چند تصویر از صفحات کلیدی و مسیر استفاده ارائه دهید؛ طرح دستی (Sketch)، وایرفریم (Wireframe) یا نمونهٔ تعاملی (Prototype) کافی است و محصول نهایی لازم نیست.</p></article>
+<article class="pcard deck-card required"><span class="number" aria-hidden="true">06</span><h4>امکان‌پذیری و ریسک‌ها <bdi dir="ltr">(Feasibility & Risks)</bdi></h4><p>با زمان، مهارت و امکانات درس چه چیزی واقعاً قابل ساخت است؟ مهم‌ترین فرض یا ریسک فنی را مشخص کنید و بگویید چگونه آن را بررسی می‌کنید. هنوز نیازی به انتخاب قطعی پشتهٔ فناوری نیست.</p></article>
+<article class="pcard deck-card required"><span class="number" aria-hidden="true">07</span><h4>تیم <bdi dir="ltr">(Team)</bdi></h4><p>سه عضو را معرفی کنید: چه مهارتی به تیم می‌آورند، نقش اولیهٔ هر نفر چیست و چرا این تیم می‌تواند ایده را به محصول تبدیل کند؟ نقش‌ها در طول پروژه می‌توانند دقیق‌تر شوند.</p></article></div>
+  </div>
+  <div class="deck-group">
+    <div class="deck-heading"><h3>بخش‌های تکمیلی</h3><span>در صورت ارتباط با ایده و داشتن اطلاعات</span></div>
+    <div class="grid"><article class="pcard deck-card optional"><span class="number" aria-hidden="true">+01</span><h4>اعتبارسنجی اولیه <bdi dir="ltr">(Validation)</bdi></h4><p>اگر با کاربران احتمالی صحبت کرده‌اید یا بازخوردی گرفته‌اید، نتیجه را نشان دهید. شواهد واقعی ارزشمندند؛ عدد یا کاربر ساختگی نه.</p></article>
+<article class="pcard deck-card optional"><span class="number" aria-hidden="true">+02</span><h4>مدل کسب‌وکار <bdi dir="ltr">(Business Model)</bdi></h4><p>اگر برای ایده‌تان موضوعیت دارد، بگویید چه کسی ممکن است هزینه بپردازد و چرا. پیش‌بینی درآمد، ارزش‌گذاری یا درخواست واقعی سرمایه لازم نیست.</p></article>
+<article class="pcard deck-card optional"><span class="number" aria-hidden="true">+03</span><h4>نقشهٔ راه اولیه <bdi dir="ltr">(Roadmap)</bdi></h4><p>چند گام کوتاه برای رسیدن به MVP پیشنهاد دهید و بگویید اول چه چیزی را می‌سازید. زمان‌بندی دقیق و برنامهٔ فنی نهایی به مرحلهٔ بعد موکول می‌شود.</p></article></div>
+  </div>
+  <aside class="example"><h3>مثال: از صف بوفه تا یک محصول اینترنتی</h3><p>«علی فقط ده دقیقه بین دو کلاس فرصت دارد، اما بیشتر آن را در صف بوفه می‌گذراند. اگر بتواند قبل از رسیدن سفارش بدهد و زمان تحویل را ببیند، وقتش هدر نمی‌رود.» حالا نشان دهید کاربران اولیه چه کسانی‌اند، چگونه سفارش می‌دهند، چه تفاوتی با روش فعلی دارد و کوچک‌ترین نسخه‌ای که می‌توانید بسازید چیست.</p></aside>
+  <p class="note" style="margin-top:14px"><strong>معیار یک روایت خوب:</strong> بعد از دیدن ارائه، مخاطب باید بتواند در یک جمله بگوید چه کسی چه مشکلی دارد، محصول شما چگونه آن را حل می‌کند و چرا ساخت آن ارزش دارد.</p>
+</section>
   <section class="block">
     <div class="head"><h2>شرایط ثبت</h2></div>
     <div class="grid">
@@ -81,10 +148,11 @@
       <p class="muted">تقدم زمانی فقط مشخص می‌کند کدام گروه‌ها وارد ارزیابی می‌شوند؛ رتبه‌بندی بر اساس کیفیت Pitch Deck است، نه سرعت ثبت‌نام.</p>
     </div>
   </section>
-  <section class="block pcard cta">
-    <div><h2>آماده‌اید ایده را ثبت کنید؟</h2><p class="muted">فرم را برای گروه سه‌نفره تکمیل و PDF را به درخواست پیوست کنید.</p></div>
-    <a class="btn" href="https://github.com/ie1405-scu/ie1405-scu.github.io/issues/new?template=project.yml">ثبت درخواست پروژه در GitHub</a>
-  </section>
-  </div></main>
+
+<section class="block closing" id="register">
+  <div><h2>آماده‌اید اولین قدم را بردارید؟</h2><p class="muted">فرم گروه سه‌نفره را تکمیل و فایل PDF را به درخواست پیوست کنید.</p></div>
+  <a class="action" href="https://github.com/ie1405-scu/ie1405-scu.github.io/issues/new?template=project.yml">ثبت درخواست پروژه در GitHub</a>
+</section>
+</div></main>
 <footer><div class="wrap">محمد بصیرزاده، دانشگاه شهید چمران اهواز، دانشکدهٔ مهندسی، پاییز ۱۴۰۵</div></footer>
 <script>(function(){var b=document.querySelector('.theme');if(!b)return;b.hidden=false;b.addEventListener('click',function(){var r=document.documentElement,d=r.dataset.theme?r.dataset.theme==='dark':matchMedia('(prefers-color-scheme: dark)').matches,n=d?'light':'dark';r.dataset.theme=n;try{localStorage.setItem('theme',n)}catch(e){}})})()</script></body></html>

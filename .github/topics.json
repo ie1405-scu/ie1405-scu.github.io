@@ -7,31 +7,31 @@
   },
   {
    "n": 1,
-   "title": "از URL تا سرور"
+   "title": "از URL تا سرور: نشانی وب و DNS"
   },
   {
    "n": 2,
-   "title": "یک تراکنش HTTP"
+   "title": "ساختار و معنای درخواست و پاسخ HTTP"
   },
   {
    "n": 3,
-   "title": "state و هویت"
+   "title": "وضعیت، نشست و هویت در HTTP"
   },
   {
    "n": 4,
-   "title": "زیربنای HTTP: اتصال و TLS"
+   "title": "اتصال، نسخه‌های HTTP و TLS"
   },
   {
    "n": 5,
-   "title": "واسطه‌ها: cache و proxy و CDN"
+   "title": "واسطه‌های وب: cache و proxy و CDN"
   },
   {
    "n": 6,
-   "title": "فراتر از request/response"
+   "title": "ارتباط بلادرنگ: از polling تا WebSocket و WebRTC"
   },
   {
    "n": 7,
-   "title": "وب، وقتی کاربرش agent است"
+   "title": "وب برای کاربران خودکار: crawler و agent و MCP"
   }
  ],
  "rules": [

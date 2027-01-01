@@ -19,14 +19,14 @@
 
 | جلسه | عنوان | نسخهٔ HTML | نسخهٔ PDF |
 | :-: | --- | :-: | :-: |
-| ۰ | اینترنت چطور به اینجا رسید؟ | [مشاهده](https://ie1405-scu.github.io/00-how-we-got-here/) | [دریافت](https://ie1405-scu.github.io/00-how-we-got-here/00-how-we-got-here.pdf) |
-| ۱ | از URL تا سرور: نشانی وب و DNS | [مشاهده](https://ie1405-scu.github.io/01-url-to-server/) | [دریافت](https://ie1405-scu.github.io/01-url-to-server/01-url-to-server.pdf) |
-| ۲ | ساختار و معنای درخواست و پاسخ HTTP | [مشاهده](https://ie1405-scu.github.io/02-http-transaction/) | [دریافت](https://ie1405-scu.github.io/02-http-transaction/02-http-transaction.pdf) |
-| ۳ | وضعیت، نشست و هویت در HTTP | [مشاهده](https://ie1405-scu.github.io/03-state-identity/) | [دریافت](https://ie1405-scu.github.io/03-state-identity/03-state-identity.pdf) |
-| ۴ | اتصال، نسخه‌های HTTP و TLS | [مشاهده](https://ie1405-scu.github.io/04-connection-tls/) | [دریافت](https://ie1405-scu.github.io/04-connection-tls/04-connection-tls.pdf) |
-| ۵ | واسطه‌های وب: cache و proxy و CDN | [مشاهده](https://ie1405-scu.github.io/05-intermediaries/) | [دریافت](https://ie1405-scu.github.io/05-intermediaries/05-intermediaries.pdf) |
-| ۶ | ارتباط بلادرنگ: از polling تا WebSocket و WebRTC | [مشاهده](https://ie1405-scu.github.io/06-server-push/) | [دریافت](https://ie1405-scu.github.io/06-server-push/06-server-push.pdf) |
-| ۷ | وب برای کاربران خودکار: crawler و agent و MCP | [مشاهده](https://ie1405-scu.github.io/07-machine-clients/) | [دریافت](https://ie1405-scu.github.io/07-machine-clients/07-machine-clients.pdf) |
+| ۰ | اینترنت چگونه به شکل امروزی درآمد؟ | [مشاهده](https://ie1405-scu.github.io/00-how-we-got-here/) | [دریافت](https://ie1405-scu.github.io/00-how-we-got-here/00-how-we-got-here.pdf) |
+| ۱ | از یک نشانی تا یک ارتباط امن | [مشاهده](https://ie1405-scu.github.io/01-url-to-server/) | [دریافت](https://ie1405-scu.github.io/01-url-to-server/01-url-to-server.pdf) |
+| ۲ | HTTP؛ زبان مشترک کلاینت و سرور | [مشاهده](https://ie1405-scu.github.io/02-http-transaction/) | [دریافت](https://ie1405-scu.github.io/02-http-transaction/02-http-transaction.pdf) |
+| ۳ | وب چگونه ما را به خاطر می‌سپارد؟ | [مشاهده](https://ie1405-scu.github.io/03-state-identity/) | [دریافت](https://ie1405-scu.github.io/03-state-identity/03-state-identity.pdf) |
+| ۴ | از HTTP/1.1 تا HTTP/3؛ سریع‌تر و امن‌تر | [مشاهده](https://ie1405-scu.github.io/04-connection-tls/) | [دریافت](https://ie1405-scu.github.io/04-connection-tls/04-connection-tls.pdf) |
+| ۵ | معماری واسطه‌های وب؛ Cache و Proxy و CDN | [مشاهده](https://ie1405-scu.github.io/05-intermediaries/) | [دریافت](https://ie1405-scu.github.io/05-intermediaries/05-intermediaries.pdf) |
+| ۶ | فراتر از درخواست و پاسخ؛ ارتباطات بلادرنگ وب | [مشاهده](https://ie1405-scu.github.io/06-server-push/) | [دریافت](https://ie1405-scu.github.io/06-server-push/06-server-push.pdf) |
+| ۷ | معماری وب در عصر عامل‌های هوشمند (AI Agents) | [مشاهده](https://ie1405-scu.github.io/07-machine-clients/) | [دریافت](https://ie1405-scu.github.io/07-machine-clients/07-machine-clients.pdf) |
 
 ## تمرین‌ها
 

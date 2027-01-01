@@ -27,6 +27,7 @@
 | ۵ | معماری واسطه‌های وب؛ Cache و Proxy و CDN | [مشاهده](https://ie1405-scu.github.io/05-intermediaries/) | [دریافت](https://ie1405-scu.github.io/05-intermediaries/05-intermediaries.pdf) |
 | ۶ | فراتر از درخواست و پاسخ؛ ارتباطات بلادرنگ وب | [مشاهده](https://ie1405-scu.github.io/06-server-push/) | [دریافت](https://ie1405-scu.github.io/06-server-push/06-server-push.pdf) |
 | ۷ | معماری وب در عصر عامل‌های هوشمند (AI Agents) | [مشاهده](https://ie1405-scu.github.io/07-machine-clients/) | [دریافت](https://ie1405-scu.github.io/07-machine-clients/07-machine-clients.pdf) |
+| ۸ | معماری نرم‌افزار؛ طراحی برای امروز و فردا | [مشاهده](https://ie1405-scu.github.io/08-application-architecture/) | [دریافت](https://ie1405-scu.github.io/08-application-architecture/08-application-architecture.pdf) |
 
 ## تمرین‌ها
 

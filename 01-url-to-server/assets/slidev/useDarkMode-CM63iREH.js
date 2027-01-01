@@ -1,0 +1,1 @@
+import{f as e,m as t,p as n}from"../monaco/bundled-types-Bypx9tlp.js";function r(){return{isColorSchemaConfigured:e,isDark:n,toggleDark:t}}export{r as t};

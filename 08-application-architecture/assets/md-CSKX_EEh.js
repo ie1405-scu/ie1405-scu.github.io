@@ -1,0 +1,7 @@
+import{C as e,D as t,S as n,Z as r,_ as i,gt as a,v as o,vt as s,z as c}from"./modules/shiki-DONrtWN0.js";import{Tt as l,ot as u,st as d}from"./index-DdVj9muH.js";import{t as f}from"./LessonFigure-0fnCN0Rs.js";import{t as p}from"./default-z8LM57vL.js";var m=l({__name:`08-application-architecture.md__slidev_41`,setup(l){let{$slidev:m,$nav:h,$clicksContext:g,$clicks:_,$page:v,$renderContext:y,$frontmatter:b}=d();return g.setup(),(l,d)=>{let m=f;return c(),o(p,s(t(a(u)(a(b),40))),{default:r(()=>[d[0]||=i(`h1`,null,`در الگوی Vertical Slice، کد یک عملیات نزدیک هم قرار می‌گیرد`,-1),e(m,{kind:`compare`,items:[{title:`تفکیک افقی در ماژول سفارش`,body:`برای افزودن دلیل لغو، باید چند فایل عمومی را پیدا کنیم.`,code:`orders/
+  controllers.py
+  services.py
+  repositories.py`},{title:`برش عمودی`,body:`ورودی و هماهنگیِ ویژهٔ لغو در پوشهٔ همان عملیات قرار می‌گیرند.`,code:`orders/
+  place_order/
+  cancel_order/
+  shared_domain/`,tone:`accent`}]}),d[1]||=i(`p`,{class:`reading`},[n(`ماژول‌بندی حول قابلیت شکل می‌گیرد. `),i(`strong`,null,`برش عمودی (Vertical Slice)`),n(` کد مرتبط با یک مورد کاربرد را در کنار هم نگه می‌دارد. `),i(`strong`,null,`قواعد مشترک کسب‌وکار`),n(` نباید بی‌دلیل در هر برش تکرار شوند.`)],-1)]),_:1},16)}}},[[`__scopeId`,`data-v-df5ef463`]]);export{m as default};

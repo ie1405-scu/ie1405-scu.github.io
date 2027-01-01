@@ -1,0 +1,328 @@
+<!doctype html>
+<html lang="fa" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>پروژه‌های دانشجویی | مهندسی اینترنت</title>
+<meta name="description" content="مهندسی اینترنت، محمد بصیرزاده، دانشگاه شهید چمران اهواز، دانشکدهٔ مهندسی، پاییز ۱۴۰۵">
+<meta name="color-scheme" content="light dark">
+<script>try{var t=localStorage.getItem('theme');if(t==='dark'||t==='light')document.documentElement.dataset.theme=t}catch(e){}</script>
+<link rel="preload" href="../site-assets/vazirmatn.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../site-assets/site.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230A6C86'/%3E%3Cpath d='M7 16h18' stroke='%23fff' stroke-width='3'/%3E%3C/svg%3E"></head>
+<body><a class="skip" href="#main">رفتن به محتوا</a>
+<header class="chrome">
+<div class="tabs"><a class="tab" href="../index.html"><i class="fav"></i>مهندسی اینترنت</a></div>
+<div class="bar" dir="ltr">
+<span class="deco"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 6l-6 6 6 6"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12a7 7 0 1 1-2.05-4.95M19 4v4h-4"/></svg></span>
+<div class="omni"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="11" width="12" height="9" rx="1.5"/><path d="M9 11V8a3 3 0 0 1 6 0v3"/></svg><span class="url"><b>ie1405-scu.github.io</b>/projects/</span></div>
+<button class="theme" type="button" hidden aria-label="تغییر حالت روز و شب" title="تغییر حالت روز و شب"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
+</div>
+<nav class="marks" aria-label="پیوندهای سایت"><a href="../index.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01"/></svg>جلسه‌ها</a><a href="../policy/">قواعد کلاس</a><a href="../projects/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>پروژه‌های دانشجویی</a><a href="https://ble.ir/ie_scu" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 11 18-5v12L3 14v-3zM11.6 16.8a3 3 0 1 1-5.8-1.6"/></svg>کانال درس در بله</a><a href="https://github.com/ie1405-scu/ie1405-scu.github.io"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m16 18 6-6-6-6M8 6l-6 6 6 6"/></svg>مخزن در GitHub</a></nav>
+</header>
+<main class="wrap" id="main"><style>
+/* Project-specific styling uses the shared theme tokens in site.css. */
+.project-page{color:var(--ink);padding-block:26px 8px;line-height:1.95}
+.project-page h1,.project-page h2,.project-page h3{color:var(--ink);line-height:1.6}
+.project-page h2{font-size:clamp(21px,4vw,27px);margin:0 0 12px;font-weight:800}
+.project-page h3{font-size:18px;margin:0 0 6px;font-weight:750}
+.project-page p{margin:0 0 12px}
+.project-page p:last-child{margin-bottom:0}
+.project-page .muted{color:var(--muted)}
+.project-page bdi[dir=ltr]{font-size:.92em;overflow-wrap:anywhere}
+.project-page .launch{position:relative;overflow:hidden;padding:clamp(20px,5vw,36px);border:1px solid var(--rule);border-radius:20px;background:var(--surface)}
+.project-page .launch::before{content:"";position:absolute;inset:0;pointer-events:none;background-image:linear-gradient(var(--rule-soft) 1px,transparent 1px),linear-gradient(90deg,var(--rule-soft) 1px,transparent 1px);background-size:28px 28px;opacity:.38;mask-image:linear-gradient(to left,transparent 18%,#000)}
+.project-page .launch>*{position:relative}
+.project-page .eyebrow{color:var(--accent);font-weight:750;font-size:14px;display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.project-page .eyebrow::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 4px var(--code)}
+.project-page .launch h1{font-size:clamp(29px,6vw,46px);margin:14px 0;letter-spacing:-.025em;font-weight:850;max-width:22ch}
+.project-page .launch h1 span{color:var(--accent)}
+.project-page .launch .intro{font-size:clamp(16px,2.4vw,19px);max-width:65ch;color:var(--ink)}
+.project-page .actions{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-top:22px}
+.project-page .action{display:inline-flex;justify-content:center;align-items:center;min-height:44px;padding:8px 16px;border:1px solid var(--accent);border-radius:10px;background:var(--accent);color:var(--on-accent);font-weight:750;font-size:15px;text-decoration:none;text-align:center}
+.project-page .action:hover{background:var(--accent-strong);color:var(--on-accent)}
+.project-page .action.secondary{background:var(--surface);color:var(--accent)}
+.project-page .action.secondary:hover{background:var(--code);color:var(--accent-strong)}
+.project-page .deadline{display:inline-flex;gap:8px;align-items:center;font-size:14px;font-weight:750;color:var(--warm);background:var(--warm-soft);padding:5px 12px;border-radius:8px}
+.project-page .block{margin-top:32px;scroll-margin-top:16px}
+.project-page .mono{font:13px/1.6 var(--mono);letter-spacing:.025em;direction:ltr;unicode-bidi:isolate;display:inline-block;color:var(--muted)}
+.project-page .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:14px 0}
+.project-page .pcard{background:var(--surface);border:1px solid var(--rule);border-radius:14px;padding:18px;min-width:0}
+.project-page .pcard p{color:var(--muted);font-size:15.5px}
+.project-page .phases{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:14px 0}
+.project-page .phase{border:1px solid var(--rule);border-radius:14px;padding:20px;background:var(--surface)}
+.project-page .phase.active{border:2px solid var(--accent)}
+.project-page .phase.future{border-style:dashed}
+.project-page .phase .state-text{font-size:13px;font-weight:750;color:var(--muted);margin:4px 0 8px}
+.project-page .phase.active .state-text{color:var(--accent)}
+.project-page .funding{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));list-style:none;padding:0;gap:8px;margin:16px 0}
+.project-page .funding li{border:1px solid var(--rule);background:var(--surface);padding:12px;border-radius:10px;min-width:0}
+.project-page .funding li.current{border:2px solid var(--accent);background:var(--code)}
+.project-page .funding strong{display:block;color:var(--ink);font:700 13px/1.5 var(--mono);direction:ltr;text-align:right}
+.project-page .funding .current strong{color:var(--accent)}
+.project-page .funding small{display:block;color:var(--muted);font-size:13px;line-height:1.7;margin-top:6px}
+.project-page .note{border-inline-start:4px solid var(--accent);padding:12px 16px;background:var(--surface);border-radius:9px;color:var(--ink)}
+.project-page .note.warning{border-inline-start-color:var(--warm);background:var(--warm-soft)}
+.project-page .deck-group{margin:22px 0 0}
+.project-page .deck-heading{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.project-page .deck-heading h3{margin:0;font-size:19px}
+.project-page .deck-heading span{font-size:13px;font-weight:650;color:var(--muted)}
+.project-page .deck-card.required{border-inline-start:4px solid var(--accent)}
+.project-page .deck-card .number{font:13px/1.5 var(--mono);color:var(--accent);display:block;margin-bottom:8px}
+.project-page .deck-card.optional .number{color:var(--muted)}
+.project-page .deck-card h4{font-size:17px;margin:0 0 8px;line-height:1.7;color:var(--ink)}
+.project-page .deck-card h4 bdi{color:var(--muted);font-size:.85em;font-weight:600}
+.project-page .example{margin:14px 0 0;padding:16px 18px;border:1px dashed var(--dash);border-radius:12px;background:var(--surface)}
+.project-page .example p{font-size:15px;color:var(--ink)}
+.project-page .head{margin-bottom:10px}
+.project-page .head h2{margin:0}
+.project-page .closing{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;background:var(--surface);border:1px solid var(--accent);border-radius:16px;padding:22px}
+.project-page .closing h2{margin:0 0 4px}
+.project-page a:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
+@media(max-width:640px){.project-page{padding-top:16px}.project-page .grid,.project-page .phases{grid-template-columns:minmax(0,1fr)}.project-page .funding{grid-template-columns:repeat(2,minmax(0,1fr))}.project-page .actions,.project-page .closing{align-items:stretch}.project-page .action{white-space:normal}.project-page .closing .action{width:100%}}
+@media print{.project-page .launch::before{display:none}.project-page .pcard,.project-page .phase{break-inside:avoid}.project-page .actions{display:none}}
+
+/* Pitch-deck storyboard: consistent cards, a distinct market lesson and reference library. */
+.project-page .deck-group>.grid{gap:14px;align-items:stretch}
+.project-page .deck-card{position:relative;display:grid;grid-template-columns:42px minmax(0,1fr);align-content:start;column-gap:13px;row-gap:5px;border:1px solid var(--rule);padding:19px;border-radius:16px;box-shadow:0 3px 0 var(--rule-soft)}
+.project-page .deck-card.required{border-inline-start:1px solid var(--rule);border-top:3px solid var(--accent)}
+.project-page .deck-card .number{display:grid;place-items:center;grid-column:1;grid-row:1 / span 2;width:40px;height:40px;margin:0;border-radius:11px;background:var(--code);color:var(--accent);font:700 15px/1 var(--mono)}
+.project-page .deck-card h4{grid-column:2;margin:0;line-height:1.55;font-size:18px}
+.project-page .deck-card h4 bdi{display:block;color:var(--muted);font:13px/1.5 var(--mono);margin-top:5px;text-align:right}
+.project-page .deck-card p{grid-column:1/-1;margin:8px 0 0;font-size:15px;line-height:1.95}
+.project-page .deck-card.optional{border:1px dashed var(--dash);box-shadow:none}
+.project-page .deck-card.optional .number{color:var(--muted)}
+.project-page .deck-heading{padding-bottom:9px;border-bottom:1px solid var(--rule)}
+.project-page .deck-group.optional-group>.grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+.project-page .market-lesson{margin:18px 0;padding:20px;border:1px solid var(--rule);border-radius:16px;background:var(--surface)}
+.project-page .market-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:20px;align-items:center;margin-top:12px}
+.project-page .market-figure{display:block;width:100%;height:auto;max-width:280px;margin:auto;fill:none;stroke:none}
+.project-page .market-figure text{font:700 14px var(--mono);fill:var(--ink);stroke:none}
+.project-page .market-terms{margin:0}
+.project-page .market-terms dt{color:var(--accent);font-weight:750;margin:0 0 3px}
+.project-page .market-terms dt bdi{font:12px/1.6 var(--mono);color:var(--muted);display:block;text-align:right}
+.project-page .market-terms dd{margin:0 0 12px;color:var(--ink);font-size:15px}
+.project-page .market-terms dd:last-child{margin-bottom:0}
+.project-page .market-example{margin-top:14px;padding:12px 14px;border-radius:10px;background:var(--code);font-size:15px}
+.project-page .sample-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:16px 0}
+.project-page .sample{display:flex;flex-direction:column;align-items:stretch;gap:8px;padding:16px;background:var(--surface);border:1px solid var(--rule);border-radius:14px}
+.project-page .sample-top{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.project-page .sample-name{font:700 18px/1.6 var(--mono);color:var(--ink)}
+.project-page .sample-stage{font:12px/1.6 var(--mono);color:var(--muted);background:var(--code);padding:4px 8px;border-radius:6px}
+.project-page .sample p{font-size:15px;color:var(--muted);margin:0}
+.project-page .sample a{margin-top:auto;display:inline-flex;align-items:center;gap:6px;min-height:44px;font-weight:700;font-size:14px;text-decoration:none}
+.project-page .sample a:hover{text-decoration:underline}
+.project-page .sample a svg{width:15px;height:15px}
+@media(min-width:641px) and (max-width:790px){.project-page .deck-group.optional-group>.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){.project-page .deck-group.optional-group>.grid,.project-page .sample-grid,.project-page .market-layout{grid-template-columns:minmax(0,1fr)}.project-page .deck-card{padding:16px}.project-page .market-figure{max-width:230px}}
+
+/* Stage two: compact technical requirements, readable in both themes. */
+.project-page #stage-2 h3{margin-top:22px}
+.project-page #stage-2 .pcard h3{margin-top:0}
+.project-page #stage-2 li{margin-block:7px}
+.project-page #stage-2 .grid{margin-block:12px}
+.project-page .stage2-req{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);margin:14px 0 20px;border:1px solid var(--rule);border-radius:12px;overflow:hidden;background:var(--surface)}
+.project-page .stage2-req dt,.project-page .stage2-req dd{margin:0;padding:10px 14px;border-bottom:1px solid var(--rule);min-width:0;overflow-wrap:anywhere}
+.project-page .stage2-req dt{font-weight:700;color:var(--ink);direction:ltr;text-align:right;background:var(--code)}
+.project-page .stage2-req dd{color:var(--ink)}
+.project-page .stage2-req dt:last-of-type,.project-page .stage2-req dd:last-of-type{border-bottom:0}
+@media(max-width:640px){.project-page .stage2-req{grid-template-columns:minmax(0,1fr)}.project-page .stage2-req dt{border-bottom:0;padding-bottom:5px}.project-page .stage2-req dd{padding-top:7px}}
+
+/* Two linked pages, presented as tabs. Each phase has its own URL. */
+.project-page .phase-nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;padding:5px;background:var(--surface);border:1px solid var(--rule);border-radius:12px;margin:0 0 16px}
+.project-page .phase-nav a{display:flex;flex-direction:column;justify-content:center;min-width:0;min-height:52px;padding:8px 13px;border:1px solid transparent;border-radius:8px;text-decoration:none;color:var(--ink);font-weight:750;line-height:1.7}
+.project-page .phase-nav a small{color:var(--muted);font-size:13px;font-weight:500}
+.project-page .phase-nav a[aria-current="page"]{border-color:var(--accent);background:var(--code);color:var(--accent)}
+.project-page .phase-nav a:hover{border-color:var(--accent)}
+@media(max-width:400px){.project-page .phase-nav a{padding:7px 9px;font-size:14px}.project-page .phase-nav a small{font-size:11px}}
+@media print{.project-page .phase-nav{display:none}}
+
+/* Reading rhythm and educational diagrams — shared by both project phases. */
+.project-page{line-height:2}
+.project-page .phase-nav{margin-bottom:24px}
+.project-page .launch{padding:clamp(22px,5vw,38px)}
+.project-page .block{margin-top:clamp(34px,5.5vw,52px)}
+.project-page>.block:not(.closing){border-top:1px solid var(--rule);padding-top:clamp(22px,4vw,30px)}
+.project-page h2{margin-bottom:18px}
+.project-page p{margin-block:0 16px}
+.project-page p+p{margin-top:14px}
+.project-page .head{margin-bottom:18px}
+.project-page .grid,.project-page .sample-grid{gap:16px;margin-block:20px}
+.project-page .deck-group{margin-top:32px}
+.project-page .deck-group>.grid{gap:16px}
+.project-page .market-lesson{margin-block:28px}
+.project-page .note{margin-block:22px;padding:15px 18px}
+.project-page .pcard p:last-child,.project-page .note:last-child{margin-bottom:0}
+.project-page .stage2-part{margin-top:clamp(30px,5vw,44px);padding-top:clamp(22px,3.5vw,28px);border-top:1px solid var(--rule)}
+.project-page .stage2-part>h3{font-size:clamp(19px,3vw,23px);font-weight:800;line-height:1.65;margin:0 0 16px}
+.project-page .stage2-part>ul{padding-inline-start:1.5em;margin:16px 0 20px}
+.project-page .stage2-part>ul>li{padding-inline-start:3px;margin-block:12px;line-height:2}
+.project-page .stage2-part>ul>li::marker{color:var(--accent)}
+.project-page .stage2-part .pcard h3{margin-top:0}
+.project-page .stage2-req{margin-block:20px 0}
+.project-page .stage2-req dt,.project-page .stage2-req dd{padding:13px 16px}
+.project-page .learning-figure{margin:22px 0 26px;padding:clamp(14px,3vw,24px);border:1px solid var(--rule);border-radius:16px;background:var(--surface)}
+.project-page .learning-figure figcaption{margin-top:18px;color:var(--muted);font-size:14px;line-height:1.85}
+.project-page .learning-figure .figure-title{display:block;color:var(--ink);font-size:16px;font-weight:800;margin-bottom:18px}
+.project-page .architecture-diagram{max-width:620px;margin:auto;text-align:center}
+.project-page .arch-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.project-page .arch-node{min-width:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;padding:13px 8px;border:1px solid var(--rule);border-radius:11px;background:var(--bg);color:var(--ink);line-height:1.65;overflow-wrap:anywhere}
+.project-page .arch-node strong{font-weight:750;font-size:15px}
+.project-page .arch-node small{color:var(--muted);font-size:12px}
+.project-page .arch-node svg{width:24px;height:24px;color:var(--accent)}
+.project-page .arch-node.interface{background:var(--code);border-color:var(--accent)}
+.project-page .arch-node.shared{background:var(--code);border:1px solid var(--accent);max-width:390px;margin-inline:auto}
+.project-page .arch-node.storage{max-width:240px;margin-inline:auto}
+.project-page .arch-arrows{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;color:var(--accent);font-size:23px;line-height:1.3;margin:4px 0}
+.project-page .arch-merge{display:block;width:100%;height:42px;color:var(--accent);stroke-width:2;overflow:visible;margin:2px 0}
+.project-page .arch-single-arrow{color:var(--accent);font-size:22px;line-height:1.3;margin:4px 0}
+.project-page .story-flow{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;list-style:none;padding:0;margin:0}
+.project-page .story-flow li{display:flex;flex-direction:column;gap:7px;position:relative;min-width:0;padding:12px;border:1px solid var(--rule);border-radius:10px;background:var(--bg);line-height:1.65}
+.project-page .story-flow strong{font-size:15px;color:var(--ink)}
+.project-page .story-flow small{font-size:13px;color:var(--muted)}
+.project-page .story-flow .story-number{font:700 13px/1.5 var(--mono);color:var(--accent)}
+@media(max-width:640px){
+  .project-page .stage2-req dt{padding:11px 13px 5px}
+  .project-page .stage2-req dd{padding:8px 13px 14px}
+  .project-page .story-flow{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .project-page .arch-pair,.project-page .arch-arrows{gap:8px}
+  .project-page .arch-node strong{font-size:13px}
+  .project-page .arch-node small{font-size:11px}
+}
+@media print{.project-page .learning-figure{break-inside:avoid}.project-page .stage2-part{margin-top:24px;padding-top:16px}}
+.project-page .architecture-defense{margin-top:26px;padding:clamp(16px,3vw,24px);border-inline-start:4px solid var(--accent)}
+.project-page .architecture-defense h4{font-size:clamp(17px,2.6vw,20px);line-height:1.7;margin:0 0 14px;color:var(--ink)}
+.project-page .architecture-defense>p{color:var(--ink)}
+.project-page .architecture-defense ul{margin:14px 0 20px;padding-inline-start:1.5em}
+.project-page .architecture-defense li{margin-block:12px;line-height:2}
+.project-page .architecture-defense li::marker{color:var(--accent)}
+.project-page .architecture-defense .note{background:var(--code);margin-bottom:0}
+
+/* Visual emphasis for documentation and an illustration of agent harnesses. */
+.project-page .doc-heading{display:flex;align-items:center;flex-wrap:wrap;gap:10px}
+.project-page .doc-heading .doc-icon{display:grid;place-items:center;width:36px;height:36px;flex:none;border-radius:10px;color:var(--accent);background:var(--code);border:1px solid var(--accent)}
+.project-page .doc-heading .doc-icon svg{width:22px;height:22px}
+.project-page .doc-heading .doc-important{font-size:12px;font-weight:750;color:var(--warm);background:var(--warm-soft);padding:3px 9px;border-radius:6px}
+.project-page .harness-figure{display:block;margin:24px auto 30px;padding:0;width:100%;max-width:640px}
+.project-page .harness-figure img{display:block;width:100%;height:auto;margin-inline:auto;border-radius:12px}
+@media(max-width:640px){.project-page .harness-figure{margin-block:20px 24px}.project-page .doc-heading{gap:8px}}
+</style>
+<div class="project-page" id="stage-2">
+<nav class="phase-nav" aria-label="مراحل پروژه">
+  <a href="stage-1/">مرحلهٔ اول<small>دفاع از ایده · Pitch Deck</small></a>
+  <a href="./" aria-current="page">مرحلهٔ دوم<small>توسعه و دفاع مهندسی</small></a>
+</nav>
+<header class="launch">
+  <p class="eyebrow">پروژهٔ گروهی · مهندسی اینترنت · پاییز ۱۴۰۵</p>
+  <span class="mono">PROJECT / 02 — ENGINEERING DEFENSE</span>
+  <h1>از دفاع از ایده، <span>تا دفاع از محصول.</span></h1>
+  <p class="intro">مرحلهٔ دوم آغاز شده است. ایدهٔ خود را به محصولی واقعی برای انسان و عامل هوش مصنوعی تبدیل کنید و از تصمیم‌های مهندسی آن دفاع کنید.</p>
+  <p style="margin-top:20px"><span class="deadline">مهلت نهایی تحویل: روز آخرین امتحان</span></p>
+  <p class="muted" style="font-size:14px">تاریخ دقیق پس از مشخص‌شدن برنامهٔ امتحانات اعلام می‌شود. در صورت امکان، مهلت تحویل حداکثر تا یک هفته پس از پایان امتحانات قابل تمدید است؛ تمدید قطعی نیست.</p>
+  <p class="note"><strong>امتیاز تشویقی:</strong> سه گروه اولی که پروژه و تمامی موارد قابل تحویل را به‌صورت کامل و مطابق الزامات تحویل دهند، امتیاز تشویقی دریافت می‌کنند.</p>
+</header>
+<section class="block" aria-labelledby="stage-2-title">
+  <h2 id="stage-2-title">مرحلهٔ دوم: از ایده تا محصول</h2>
+  <p>در مرحلهٔ اول از ایدهٔ خود دفاع کردید. اکنون باید نسخه‌ای قابل استفاده از محصول (MVP) بسازید، آن را روی اینترنت مستقر کنید (Deployment) و از تصمیم‌های مهندسی خود دفاع کنید. کیفیت پیاده‌سازی مهم‌تر از تعداد امکانات است؛ انتخاب فناوری‌ها و زیرساخت بر عهدهٔ گروه است.</p>
+  <section class="stage2-part" aria-labelledby="stage2-part-1">
+    <h3 id="stage2-part-1">۱. الزامات فنی</h3>
+  <p>مفاهیم درس را به‌صورت واقعی و کاربردی در محصول به کار بگیرید:</p>
+  <dl class="stage2-req">
+    <dt>HTTP و HTTPS/TLS</dt><dd>استفادهٔ صحیح از متدها، کدهای وضعیت و سرآیندهای HTTP؛ دسترسی امن به محصول.</dd>
+    <dt>Authentication &amp; Authorization</dt><dd>احراز هویت کاربران و کنترل مجوز دسترسی به داده‌ها و عملیات.</dd>
+    <dt>Cookie &amp; Session</dt><dd>استفاده از کوکی و مدیریت امن وضعیت و نشست کاربران انسانی.</dd>
+    <dt>HTTP Cache &amp; CDN</dt><dd>سیاست مناسب کش، تفکیک پاسخ‌های عمومی و خصوصی و استفادهٔ واقعی از CDN.</dd>
+    <dt>API</dt><dd>رابط برنامه‌نویسی برای قابلیت‌های اصلی محصول.</dd>
+    <dt>Webhook یا SSE</dt><dd>پیاده‌سازی حداقل یکی از این دو در یک بخش کاربردی محصول؛ مثلاً اطلاع‌رسانی رویداد یا نمایش زندهٔ وضعیت.</dd>
+    <dt><code>robots.txt</code></dt><dd>ارائهٔ فایل در ریشهٔ سایت و تعیین سیاست خزش متناسب با محصول؛ این فایل جایگزین کنترل دسترسی نیست.</dd>
+    <dt>MCP</dt><dd>ارائهٔ سرور MCP قابل اتصال برای استفادهٔ عامل‌های هوش مصنوعی از محصول.</dd>
+  </dl>
+  </section>
+  <section class="stage2-part" aria-labelledby="stage2-part-2">
+    <h3 id="stage2-part-2">۲. دو نوع کاربر: انسان و عامل هوش مصنوعی</h3>
+  <div class="grid">
+    <article class="pcard"><h3>Human</h3><p>کاربر انسانی از طریق رابط گرافیکی محصول با آن تعامل می‌کند.</p></article>
+    <article class="pcard"><h3>AI Agent</h3><p>عامل از طریق یک MCP Client به سرور MCP متصل می‌شود، ابزارهای محصول را کشف می‌کند و در محدودهٔ مجوزهای خود از قابلیت‌های واقعی آن استفاده می‌کند.</p></article>
+  </div>
+  <figure class="learning-figure">
+    <strong class="figure-title">یک محصول، دو مسیر دسترسی</strong>
+    <div class="architecture-diagram" role="img" aria-label="کاربر انسانی از طریق رابط وب و عامل هوش مصنوعی از طریق MCP Server به منطق مشترک محصول و داده‌های آن دسترسی دارند.">
+      <div aria-hidden="true">
+        <div class="arch-pair">
+          <div class="arch-node"><svg viewBox="0 0 24 24"><circle cx="12" cy="7" r="3"/><path d="M5 21v-3a7 7 0 0 1 14 0v3"/></svg><strong>کاربر انسانی</strong><small>Human</small></div>
+          <div class="arch-node"><svg viewBox="0 0 24 24"><rect x="4" y="7" width="16" height="13" rx="3"/><path d="M12 7V3M9 3h6M8 13h.01M16 13h.01M9 17h6"/></svg><strong>عامل هوش مصنوعی</strong><small>AI Agent / MCP Client</small></div>
+        </div>
+        <div class="arch-arrows"><span>↓</span><span>↓</span></div>
+        <div class="arch-pair">
+          <div class="arch-node interface"><strong>رابط وب</strong><small>Web UI / HTTPS</small></div>
+          <div class="arch-node interface"><strong>سرور MCP</strong><small>MCP Server / Tools</small></div>
+        </div>
+        <svg class="arch-merge" viewBox="0 0 400 42" preserveAspectRatio="none"><path d="M100 0V13H200M300 0V13H200V36M194 29l6 7 6-7" /></svg>
+        <div class="arch-node shared"><strong>منطق مشترک محصول</strong><small>Business Logic · Access Control</small></div>
+        <div class="arch-single-arrow">↓</div>
+        <div class="arch-node storage"><svg viewBox="0 0 24 24"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 4 16 4 16 0V5M4 12c0 4 16 4 16 0"/></svg><strong>داده‌های محصول</strong></div>
+      </div>
+    </div>
+    <figcaption>نمای مفهومی، نه معماری اجباری. هر دو مسیر باید به قابلیت‌های واقعی محصول متصل باشند؛ احراز هویت و کنترل دسترسی نیز متناسب با هر مسیر اعمال می‌شود.</figcaption>
+  </figure>
+  <p class="note"><strong>قرار نیست محصول شما الزاماً خودش هوش مصنوعی داشته باشد؛ قرار است هوش مصنوعی بتواند کاربر محصول شما باشد.</strong> هر دو رابط باید به منطق و داده‌های مشترک محصول متصل باشند. در دفاع، یک سناریوی واقعی از تعامل عامل با MCP را نمایش دهید.</p>
+  </section>
+  <section class="stage2-part" aria-labelledby="stage2-part-3">
+    <h3 id="stage2-part-3">۳. یک قابلیت خلاقانه</h3>
+  <p>علاوه بر الزامات بالا، حداقل یک قابلیت خلاقانه و متناسب با مسئلهٔ محصول طراحی و پیاده‌سازی کنید. در مستند توضیح دهید چه نیازی را برطرف می‌کند، چرا آن را انتخاب کرده‌اید و چگونه کار می‌کند. ارزش و کاربرد این قابلیت مهم‌تر از پیچیدگی آن است.</p>
+  </section>
+  <section class="stage2-part" aria-labelledby="stage2-part-4">
+    <h3 id="stage2-part-4" class="doc-heading"><span class="doc-icon" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z"/><path d="M14 2v6h6M8 13h8M8 17h8"/></svg></span><span>۴. مستند فنی (Technical Document)</span><span class="doc-important">مهم</span></h3>
+  <p>مستندی مختصر و مختص محصول خود تهیه کنید که موارد زیر را پوشش دهد:</p>
+  <ul>
+    <li><strong>معماری و استقرار:</strong> نمودار اجزا و لایه‌ها، جهت وابستگی‌ها، مسیر درخواست و پاسخ و محل اجرای اجزا. تفاوت لایه‌بندی منطقی (Layer) و طبقات استقرار (Tier) را در محصول خود مشخص کنید.</li>
+    <li><strong>فناوری‌ها و تصمیم‌ها:</strong> پشتهٔ فناوری (Tech Stack)، دلایل انتخاب، گزینه‌های جایگزین و بده‌بستان‌های مهندسی (Trade-offs).</li>
+    <li><strong>الزامات فنی:</strong> محل و نحوهٔ پیاده‌سازی هر مورد، دلیل استفاده و شواهد عملکرد آن (مانند DevTools، curl یا آزمون‌ها). ابزارهای MCP و نمونهٔ تعامل عامل را نیز توضیح دهید.</li>
+    <li><strong>اقدامات امنیتی:</strong> ریسک‌های مرتبط با محصول و اقدامات انجام‌شده برای کاهش آن‌ها؛ از جمله احراز هویت، کنترل دسترسی انسان و عامل، امنیت کوکی و نشست، اعتبارسنجی ورودی، محافظت در برابر CSRF/XSS در صورت ارتباط، حفاظت از داده‌ها و کلیدهای محرمانه، جلوگیری از کش‌شدن نامناسب اطلاعات خصوصی و امنیت Webhook در صورت استفاده. شواهد آزمون و ریسک‌های باقی‌مانده را بیان کنید.</li>
+    <li><strong>نقش اعضا و همکاری تیمی:</strong> مسئولیت هر عضو، کارهایی که واقعاً انجام داده و نحوهٔ تقسیم وظایف، هماهنگی، بازبینی کد و تصمیم‌گیری مشترک را مشخص کنید. برای مشارکت اعضا و فرایند همکاری، به شواهد موجود در مخزن Git ارجاع دهید.</li>
+    <li><strong>قابلیت خلاقانه و محدودیت‌ها:</strong> ارزش قابلیت اضافه، نحوهٔ پیاده‌سازی و محدودیت‌های فعلی محصول.</li>
+  </ul>
+  <p class="note"><strong>همکاری تیمی بخشی از نمرهٔ پروژه است.</strong> کیفیت مشارکت و همکاری اعضا ارزیابی می‌شود، نه صرفاً تعداد Commitها.</p>
+  <aside class="pcard architecture-defense">
+    <h4>معماری و لایه‌بندی؛ بخش مهم دفاع مهندسی</h4>
+    <p>با توجه به درس معماری نرم‌افزار، ساختار واقعی کد خود را توضیح دهید و برای انتخاب‌هایتان دلیل بیاورید:</p>
+    <ul>
+      <li><strong>تفکیک مسئولیت‌ها (Separation of Concerns):</strong> رابط‌ها (Presentation)، منطق دامنه یا کسب‌وکار (Business Logic / Domain Logic) و دسترسی به داده (Data Access) چگونه از هم جدا شده‌اند؟</li>
+      <li><strong>منطق مشترک و مرز عملیات:</strong> قواعد محصول کجا تعریف شده‌اند؟ نشان دهید رابط وب و MCP چگونه از قواعد و عملیات مشترک استفاده می‌کنند، بدون اینکه منطق را در هر رابط تکرار کنند. در صورت استفاده از Service Layer، مسئولیت آن را توضیح دهید.</li>
+      <li><strong>الگوها و وابستگی‌ها:</strong> چرا معماری و الگوهای فعلی را انتخاب کرده‌اید؟ دربارهٔ انسجام (Cohesion)، وابستگی (Coupling) و هزینهٔ پیچیدگی توضیح دهید. الگوهای دیگری مانند MVC، Transaction Script، Domain Model یا Repository را در صورت استفاده یا بررسی، مستند کنید.</li>
+      <li><strong>تغییرپذیری و آزمون‌پذیری:</strong> یک تغییر محتمل در قواعد محصول را مثال بزنید؛ مشخص کنید کدام بخش‌های کد تغییر می‌کنند و چگونه صحت رفتار هر دو رابط را آزمون می‌کنید.</li>
+    </ul>
+    <p class="note"><strong>صرف پوشه‌بندی، معماری نیست.</strong> تعداد لایه‌ها یا استفاده از معماری پیچیده الزامی نیست؛ ساختار باید متناسب با نیاز محصول باشد و بتوانید از آن دفاع کنید.</p>
+  </aside>
+  </section>
+  <section class="stage2-part" aria-labelledby="stage2-part-5">
+    <h3 id="stage2-part-5">۵. توسعه با کمک هوش مصنوعی</h3>
+  <figure class="harness-figure">
+    <img src="harness.webp?v=e0216e18" alt="تصویر طنزآمیز انسانی که با مهار و افسار، گروهی از ربات‌ها را برای کشیدن یک گاری هدایت می‌کند." width="1200" height="670" loading="lazy" decoding="async">
+  </figure>
+  <p>در بخشی مستقل از مستند فنی، فرایند واقعی همکاری با AI را توضیح دهید:</p>
+  <ul>
+    <li>از چه مدل‌هایی و چه Agent Harnessهایی استفاده کردید؟ برای مثال <a href="https://chatgpt.com/codex/" target="_blank" rel="noopener noreferrer"><bdi dir="ltr">Codex</bdi></a>، <a href="https://claude.com/product/claude-code" target="_blank" rel="noopener noreferrer"><bdi dir="ltr">Claude Code</bdi></a>، <a href="https://cursor.com/" target="_blank" rel="noopener noreferrer"><bdi dir="ltr">Cursor</bdi></a> یا <a href="https://qoder.com/" target="_blank" rel="noopener noreferrer"><bdi dir="ltr">Qoder</bdi></a>؛ گزینه‌های متن‌باز مانند <a href="https://opencode.ai/" target="_blank" rel="noopener noreferrer"><bdi dir="ltr">OpenCode</bdi></a>، <a href="https://qwen.ai/qwencode" target="_blank" rel="noopener noreferrer"><bdi dir="ltr">Qwen Code</bdi></a> و <a href="https://docs.cline.bot/" target="_blank" rel="noopener noreferrer"><bdi dir="ltr">Cline</bdi></a> را هم می‌توانید بررسی کنید. انتخاب ابزار بر عهدهٔ شماست.</li>
+    <li>از چه قابلیت‌هایی مانند Planning، مدیریت Context، دستورالعمل‌های پروژه (<code>AGENTS.md</code>)، Skills، MCP، Subagents، اجرای آزمون و Code Review استفاده کردید و چرا؟ استفاده از همهٔ این قابلیت‌ها الزامی نیست.</li>
+    <li>AI در چه بخش‌هایی کمک کرد، کجا اشتباه کرد و چگونه کد و پیشنهادهای آن را بررسی و اصلاح کردید؟ نمونه‌های واقعی از گردش‌کار و شواهد توسعه ارائه کنید.</li>
+  </ul>
+  <p class="note">مسئولیت نهایی کد و تصمیم‌های مهندسی بر عهدهٔ اعضای گروه است؛ حتی اگر AI آن‌ها را تولید کرده باشد.</p>
+  </section>
+  <section class="stage2-part" aria-labelledby="stage2-part-6">
+    <h3 id="stage2-part-6">۶. موارد قابل تحویل</h3>
+  <p>توسعهٔ پروژه باید از ابتدا در یک مخزن مشترک Git انجام شود، نه اینکه فقط نسخهٔ نهایی در آن بارگذاری شود. هر عضو با حساب و هویت مشخص خود مشارکت کند و تاریخچهٔ تغییرات قابل بررسی باشد. در صورت خصوصی بودن مخزن، دسترسی لازم را به مدرس و تیم حل تمرین بدهید.</p>
+  <ul>
+    <li>نشانی اینترنتی محصول مستقرشده و قابل استفاده.</li>
+    <li>لینک مخزن Git پروژه (برای مثال در GitHub)، همراه با تاریخچهٔ واقعی توسعه، مشارکت مشخص اعضا و راهنمای اجرا (README).</li>
+    <li>نشانی و راهنمای اتصال به MCP Server.</li>
+    <li>نسخهٔ اصلاح‌شدهٔ Pitch Deck (PDF)، بر اساس بازخورد تیم حل تمرین و تجربه‌های حاصل از توسعه.</li>
+    <li>مستند فنی، شامل گزارش اقدامات امنیتی، قابلیت خلاقانه، استفاده از AI، نقش اعضا و نحوهٔ همکاری تیمی.</li>
+    <li>اطلاعات لازم برای آزمایش محصول، به روشی امن و بدون انتشار اطلاعات محرمانه.</li>
+  </ul>
+  </section>
+  <section class="stage2-part" aria-labelledby="stage2-part-7">
+    <h3 id="stage2-part-7">۷. دفاع نهایی</h3>
+  <p>محصول را به‌صورت زنده نمایش دهید؛ سناریوی کاربر انسانی، تعامل عامل از طریق MCP و قابلیت خلاقانه را نشان دهید. تمام اعضای گروه باید بتوانند نحوهٔ عملکرد محصول و دلایل تصمیم‌های فنی خود را توضیح دهند. در دفاع معماری، مسیر یک عملیات واقعی را از رابط وب و MCP تا منطق دامنه و داده‌ها روی نمودار و کد نشان دهید و از مرز لایه‌ها، جهت وابستگی‌ها و اثر یک تغییر محتمل دفاع کنید.</p>
+  <p class="note"><strong>هدف، ساخت نرم‌افزاری نیست که فقط کار کند؛ هدف، ساخت نرم‌افزاری است که بدانید چرا و چگونه کار می‌کند.</strong></p>
+  </section>
+</section>
+</div><script>(function(){var old=['#phase-title','#pitch-title','#pitch-guide','#guide-title','#market-size','#market-title','#pitch-examples','#examples-title','#register'];if(old.indexOf(location.hash)!==-1){location.replace('stage-1/'+location.hash)}})()</script></main>
+<footer><div class="wrap">محمد بصیرزاده، دانشگاه شهید چمران اهواز، دانشکدهٔ مهندسی، پاییز ۱۴۰۵</div></footer>
+<script>(function(){var b=document.querySelector('.theme');if(!b)return;b.hidden=false;b.addEventListener('click',function(){var r=document.documentElement,d=r.dataset.theme?r.dataset.theme==='dark':matchMedia('(prefers-color-scheme: dark)').matches,n=d?'light':'dark';r.dataset.theme=n;try{localStorage.setItem('theme',n)}catch(e){}})})()</script></body></html>

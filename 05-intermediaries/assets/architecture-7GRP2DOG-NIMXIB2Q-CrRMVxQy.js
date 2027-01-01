@@ -1,0 +1,1 @@
+import{w as e}from"./chunk-YOWFEKIV-BMmq2nLE.js";export{e as createArchitectureServices};
